@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Club - Phase 1 Syllabus</title>
+    <style>
+      /* --- CORE STYLES FROM YOUR MAIN PAGE --- */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      :root {
+        --dark-navy: #0d182a;
+        --medium-navy: #1a324f;
+        --bright-blue: #2a6190;
+        --white: #ffffff;
+        --light-gray: #f5f7fa;
+        --highlight-red: #e74c3c;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          "Helvetica Neue", Arial, sans-serif;
+        line-height: 1.6;
+        color: var(--dark-navy);
+        background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+        overflow-x: hidden;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+      .section-title {
+        text-align: center;
+        font-size: 2.8rem;
+        color: var(--dark-navy);
+        margin-bottom: 1rem;
+         background: linear-gradient(
+          135deg,
+          var(--dark-navy),
+          var(--bright-blue)
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+      }
+      .section-subtitle {
+        text-align: center;
+        max-width: 800px;
+        margin: 0 auto 3rem auto;
+        color: var(--medium-navy);
+        font-size: 1.2rem;
+        opacity: 0.9;
+      }
+
+      /* --- SYLLABUS SPECIFIC STYLES --- */
+      .syllabus-section {
+        padding: 4rem 0;
+      }
+      .syllabus-logo {
+        max-width: 550px; /* Adjust size as needed */
+        height: auto;
+        margin: 0 auto 1rem;
+        display: block;
+        filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+      }
+      .syllabus-phase-title {
+        text-align: center;
+        font-size: 2rem;
+        color: var(--dark-navy);
+        margin-top: 4rem;
+        margin-bottom: 2rem;
+        border-top: 1px solid #ddd;
+        padding-top: 3rem;
+      }
+      .syllabus-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 2rem;
+      }
+      .syllabus-card {
+        background: white;
+        padding: 2.5rem;
+        border-radius: 16px;
+        box-shadow: 0 10px 40px rgba(13, 24, 42, 0.08);
+        transition: all 0.3s ease;
+        border-top: 4px solid var(--bright-blue);
+      }
+      .syllabus-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 50px rgba(13, 24, 42, 0.12);
+      }
+      .syllabus-card h3 {
+        color: var(--dark-navy);
+        margin-bottom: 1.5rem;
+        font-size: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+      }
+      .syllabus-card h4 {
+        color: var(--medium-navy);
+        font-size: 1.1rem;
+        margin-top: 1.5rem;
+        margin-bottom: 0.75rem;
+        font-weight: 600;
+        border-left: 3px solid var(--bright-blue);
+        padding-left: 10px;
+      }
+      .syllabus-card p {
+        color: var(--medium-navy);
+        line-height: 1.7;
+      }
+      .syllabus-card ul {
+        list-style: none;
+        padding-left: 0;
+        color: var(--medium-navy);
+      }
+      .syllabus-card li {
+        margin-bottom: 0.5rem;
+        display: flex;
+        align-items: flex-start;
+      }
+      .syllabus-card li::before {
+        content: "✓";
+        color: var(--bright-blue);
+        font-weight: bold;
+        margin-right: 10px;
+        margin-top: -2px;
+      }
+
+      /* --- COMING SOON SECTION STYLES --- */
+      .coming-soon-card {
+        background: #f5f7fa;
+        padding: 2rem;
+        border-radius: 16px;
+        border: 2px dashed #cbd5e1;
+        text-align: center;
+        color: #94a3b8;
+      }
+      .coming-soon-card ul {
+          list-style: none;
+          padding: 0;
+          display: flex;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 1rem;
+      }
+      .coming-soon-card li {
+          background-color: #e9ecef;
+          padding: 0.5rem 1rem;
+          border-radius: 20px;
+          color: var(--medium-navy);
+          font-weight: 500;
+      }
+
+       /* --- RESPONSIVE STYLES --- */
+       @media (max-width: 768px) {
+        .section-title {
+            font-size: 2.2rem;
+        }
+        .section-subtitle {
+            font-size: 1.1rem;
+        }
+        .syllabus-phase-title {
+            font-size: 1.8rem;
+        }
+        .syllabus-card {
+            padding: 1.5rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="syllabus-section">
+        <div class="container">
+          <img
+            src="Main_logo_transparent.png"
+            alt="UMB Cybersecurity Club Logo"
+            class="syllabus-logo"
+          />
+
+          <h1 class="section-title">Our Fall PHASE 1 Roadmap</h1>
+          <p class="section-subtitle">
+            Here's a look at the exciting skills and projects we'll be tackling
+            this semester. We start with the basics and build towards a final,
+            hands-on competition. No experience required!
+          </p>
+
+          <h2 class="syllabus-phase-title">
+            Phase 1: Mastering Your Environment (Weeks 1-5)
+          </h2>
+          <div class="syllabus-grid">
+            <div class="syllabus-card">
+              <h3>
+                <span role="img" aria-label="laptop">💻</span> Your Command Center & Virtual Lab
+              </h3>
+              <h4>Mission:</h4>
+              <p>
+                To understand your base of operations. Before we hack, we build. We'll explore the command line and learn why a virtual lab is the most important tool for any security explorer.
+              </p>
+              <h4>What you'll learn:</h4>
+              <ul>
+                <li>The difference between a Terminal, Shell, and Command Line.</li>
+                <li>What a Virtual Machine (VM) is and why we use them.</li>
+                <li>How to run your first command:<code>whoami</code></li>
+              </ul>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>
+                <span role="img" aria-label="flag">🚩</span> The Bandit Challenge
+              </h3>
+              <h4>Mission:</h4>
+              <p>
+                To master the Linux command line by playing the OverTheWire Bandit wargame. This hands-on challenge is the best way to learn essential commands by solving fun puzzles.
+              </p>
+              <h4>What you'll learn:</h4>
+              <ul>
+                <li>Connecting to a remote server with ssh.</li>
+                <li>Essential commands like <code>ls,cat,find,grep</code></li>
+                <li>Understanding file permissions.</li>
+              </ul>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>
+                <span role="img" aria-label="book">📖</span> The Academy: Linux Fundamentals
+              </h3>
+              <h4>Mission:</h4>
+              <p>
+                To solidify the practical skills learned in Bandit with a structured learning module from Hack The Box Academy, filling in theoretical gaps.
+              </p>
+              <h4>What you'll learn:</h4>
+              <ul>
+                <li>The Linux Filesystem Hierarchy Standard (FHS).</li>
+                <li>User and group management.</li>
+                <li>Process and package management.</li>
+              </ul>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>
+                <span role="img" aria-label="network">🌐</span> Listening to the Network: Wireshark
+              </h3>
+              <h4>Mission:</h4>
+              <p>
+                To learn how computers talk to each other. We will capture and break down live network traffic to find interesting data hidden within the conversation.
+              </p>
+              <h4>What you'll learn:</h4>
+              <ul>
+                <li>Fundamentals of network traffic, packets, and protocols.</li>
+                <li>Using Wireshark to capture, filter, and inspect data.</li>
+              </ul>
+            </div>
+
+            <div class="syllabus-card">
+              <h3>
+                <span role="img" aria-label="snake">🐍</span> Automation Basics: Python for Security
+              </h3>
+              <h4>Mission:</h4>
+              <p>
+                To understand the "automation mindset" by writing simple Python scripts to solve tedious tasks and replace hours of manual work.
+              </p>
+              <h4>What you'll learn:</h4>
+              <ul>
+                <li>The basics of scripting (variables, loops, functions).</li>
+                <li>How to connect to a server with code.</li>
+                <li>Writing a simple program to solve a basic challenge.</li>
+              </ul>
+            </div>
+          </div>
+
+          <h2 class="syllabus-phase-title">
+            Phase 2: Practical Application & Project Building (Coming Soon)
+          </h2>
+          <div class="coming-soon-card">
+            <ul>
+              <li>Project Kickoff & Team Formation</li>
+              <li>In-Class Project Work & Mentorship I</li>
+              <li>In-Class Project Work & Mentorship II</li>
+              <li>In-Class Project Work & Mentorship III</li>
+              <li>Project Showcase</li>
+              <li>The Capstone: Internal CTF Competition</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
